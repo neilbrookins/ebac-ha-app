@@ -1,5 +1,19 @@
 # Changelog
 
+## 2.28.0
+
+- **A beep for what can't be done**, the screen left as it is:
+  - **.** (or a short swipe up) at the end of the Bible beeps, as space
+    does, rather than saying "Error! Can't advance one verse".
+  - Going on past the end of the search results, or back before their
+    beginning, beeps, rather than showing a nearly empty screen or the
+    first screen again.
+  - On the list of translations, a number that isn't on it beeps and
+    lets you try again, rather than going back to the main menu.
+  - On the main menu and the Add menu, a swipe up or down beeps rather
+    than doing nothing; a swipe sideways goes back from the Add menu.
+- Any other key EBaC doesn't use still brings up the screen's help.
+
 ## 2.27.1
 
 - **The mouse's wheel faster still** on a passage, when turned quickly;
