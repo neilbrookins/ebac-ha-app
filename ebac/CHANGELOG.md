@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.28.1
+
+- Rebuilt with updated system software (no change to EBaC itself):
+  - zlib 1.3.2-r1 -> 1.4-r0
+  - openssl 3.5.9-r0 -> 3.5.10-r0
+  - Home Assistant base image 3.24-2026.10.3 -> 3.24-2026.11.1
+
 ## 2.28.0
 
 - **A beep for what can't be done**, the screen left as it is:
