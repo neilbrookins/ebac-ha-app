@@ -1,5 +1,22 @@
 # Changelog
 
+## 2.29.0
+
+- **Three more texts from Project Gutenberg** (**A**, then **P**):
+  - **2100**: the Bible in Swedish (`SVB-PG`, Bibeln, Gamla och Nya
+    Testamentet).
+  - **2143**: the New Testament in Danish (`DNT-PG`, Bibelen, Det nye
+    Testamente).
+  - **64440**: the New Testament and the Psalms in Low German, in Johann
+    Bugenhagen's translation (`PLATTNT-PG`).
+- They are read by one set of rules for texts whose verses are numbered
+  at the start of their lines, described for each text, so that more can
+  be added without a program of their own. Verses keep the numbers they
+  are printed with: a verse a translation leaves out stays an empty verse,
+  so the verses after it are found by their own numbers, and a misprinted
+  number stays as printed, in its place.
+- The list of texts on **P**'s screen is now in order of ebook number.
+
 ## 2.28.1
 
 - Rebuilt with updated system software (no change to EBaC itself):
