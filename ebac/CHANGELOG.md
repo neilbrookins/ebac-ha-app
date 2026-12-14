@@ -1,5 +1,22 @@
 # Changelog
 
+## 2.30.0
+
+- **A fourth place to add from: W)ayback Machine** (**A**, then **W**):
+  texts from web sites now gone, as the Internet Archive keeps them. The
+  first is the LOLCat Bible Translation Project (`LOLCAT-WB`), the whole
+  Bible in lolcat, written by its readers on lolcatbible.com (2007-2010),
+  under the GNU Free Documentation License 1.2.
+- The archive is slow, and asks to be asked slowly, so a text is added **a
+  part at a time**: a sample of four chapters (under a minute), the books
+  or chapters you type (`genesis, psalms 23`), or all the rest (about two
+  hours). Each part is added to what you have; a download stopped part way
+  goes on from there the next time. Chapters not downloaded yet, or never
+  translated on the site, are there with their verses empty, so every
+  reference has its place.
+- Everything that is text is kept: headings, and picture captions and
+  other words as notes (which voice leaves out).
+
 ## 2.29.0
 
 - **Three more texts from Project Gutenberg** (**A**, then **P**):
