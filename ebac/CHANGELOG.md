@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.30.1
+
+- EBaC itself is now **2.4.0** (it said 2.3.4 since November, through
+  several releases with new features). From now on its own number goes
+  up with each release that changes the program, so the number shown on
+  its Information screen, and when you ask "what version of EBaC is
+  this?", tells you whether you are up to date.
+
 ## 2.30.0
 
 - **A fourth place to add from: W)ayback Machine** (**A**, then **W**):
