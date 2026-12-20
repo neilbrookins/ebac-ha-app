@@ -1,5 +1,21 @@
 # Changelog
 
+## 2.31.0
+
+- **Books, not only Bibles, from Project Gutenberg** (**A**, then **P**):
+  five of its most read, which number their chapters but not their
+  verses: Alice's Adventures in Wonderland (11, `ALICE-PG`), A Christmas
+  Carol (46, `CAROL-PG`), Dracula (345, `DRACULA-PG`), Pride and Prejudice
+  (1342, `PRIDE-PG`) and Moby-Dick (2701, `MOBYDICK-PG`).
+- Each paragraph is a verse, so `Dracula 3:12` is chapter 3's twelfth
+  paragraph, and searching, reading and voice work as for any
+  translation. Each chapter's heading and title come before its verse 1;
+  what comes before chapter 1 (title page, preface, contents) is kept as
+  chapter 0; poems and letters keep their lines; illustrations' captions
+  are notes.
+- A reference to a book whose name starts with "The" now finds it.
+- EBaC itself is now **2.5.0**.
+
 ## 2.30.1
 
 - EBaC itself is now **2.4.0** (it said 2.3.4 since November, through
