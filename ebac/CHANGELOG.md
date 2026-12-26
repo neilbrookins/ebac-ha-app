@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.31.2
+
+- **EBaC 2.5.1.** The same program as 2.5.0, with a new release number:
+  EBaC's number now goes up whenever it's built differently (a new
+  compiler, library or base image), not only when its code changes, so no
+  two releases share a number. The browser version's update to Emscripten
+  7.0.5 and xterm.js 6.0.0 is the first such release.
+
 ## 2.31.1
 
 - Built from the same EBaC commit as the browser version again. The
