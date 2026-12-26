@@ -22,7 +22,7 @@ FROM ${BUILD_FROM} AS build
 # BUILD_VERSION is this app's version, which Home Assistant passes to the
 # build; EBaC's Information screen shows it ("Home Assistant app 2.1.13").
 ARG BUILD_VERSION
-ARG EBAC_COMMIT=a88493b21ba64a6323079765b278015b28309740
+ARG EBAC_COMMIT=0dcc302542fbb43a36d90e43975e8d67957807e2
 
 RUN apk add --no-cache build-base tar
 

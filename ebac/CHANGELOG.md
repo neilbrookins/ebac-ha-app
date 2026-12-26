@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.31.1
+
+- Built from the same EBaC commit as the browser version again. The
+  browser version is now built with Emscripten 7.0.5 and the newest
+  terminal libraries, checked each month from now on. EBaC itself is
+  unchanged (still **2.5.0**).
+
 ## 2.31.0
 
 - **Books, not only Bibles, from Project Gutenberg** (**A**, then **P**):
