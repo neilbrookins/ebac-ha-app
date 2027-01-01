@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.31.3
+
+- Rebuilt with updated system software (no change to EBaC itself):
+  - Home Assistant base image 3.24-2026.11.1 -> 3.24-2026.12.0
+
 ## 2.31.2
 
 - **EBaC 2.5.1.** The same program as 2.5.0, with a new release number:
